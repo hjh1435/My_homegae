@@ -72,6 +72,7 @@ export default function Video({
                     <TimeDivider key="time-divider" />
                     <DurationDisplay key="duration-display" />
                     <ProgressControl key="progress-control" />
+                    {/* @ts-expect-error video-react @types 对 FullscreenToggle 的 props 声明过严 */}
                     <FullscreenToggle key="fullscreen-toggle" />
                 </ControlBar>
                 <BigPlayButton position="center" />
